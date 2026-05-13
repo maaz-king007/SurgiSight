@@ -1,0 +1,14 @@
+path: C:/MEDHACK_FINAL/yolo_dataset  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val      # val images (relative to 'path')
+
+# Classes (0 to 7)
+names:
+  0: Illiac Artery
+  1: Illiac Vein
+  2: Obturator Nerve
+  3: Instrument
+  4: Ovary
+  5: Uterine Artery
+  6: Uterus
+  7: Removed Tissue

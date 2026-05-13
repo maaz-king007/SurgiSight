@@ -1,0 +1,9 @@
+# label:color_rgb:parts:actions
+Illiac Artery:182,33,49::
+Illiac Vein:146,170,187::
+Obturator Nerve:254,85,103::
+background:0,0,0::
+instrument:144,155,48::
+ovary:113,88,44::
+uterine artery:115,51,128::
+uterus:91,209,88::
